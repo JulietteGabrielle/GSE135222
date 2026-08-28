@@ -265,9 +265,10 @@ gsea_hallmark <- GSEA(
   pAdjustMethod = "BH"
 )
 
-# 3. Visualisation avec dotplot
+# 3. Visualisation avec dotplot 
 dotplot(gsea_hallmark, showCategory = 15, split = ".sign") + 
   facet_grid(.~.sign) +
   theme_bw() +
   ggtitle("GSEA Hallmark - Progression Précoce vs Contrôle Prolongé")
                                         
+#Intepretation biologique : Best result with hallmark (used also in reference article). Interferon alpha and gamma reply strongly decreased in the "early progression " sample, also inflammatory reply and complement. MYC oncogene overexpression, Wtn and notch also overlyespressed.
